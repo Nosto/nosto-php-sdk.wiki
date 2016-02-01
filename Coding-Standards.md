@@ -17,6 +17,6 @@ php phpcs.phar install
 
 You can run Code Sniffer using 
 
-```
+```bash
 phpcs --standard=ruleset.xml --extensions=php --ignore=lib --ignore=_data --ignore=_support --ignore=tests .`
 ```
