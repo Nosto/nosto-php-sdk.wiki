@@ -14,19 +14,19 @@ and the Nosto customer ID. It is recommended to tie the Nosto customer ID to the
 user ID, as the platform may support guest checkouts.
 
 ```php
-    .....
-    try {
-        /**
-         * @var NostoOrderInterface $order
-         * @var NostoAccount $account
-         * @var string $customerId
-         */
-        $service = new NostoServiceOrder($account);
-        $service->confirm($order, $customerId);
-    } catch (NostoException $e) {
-        // handle error
-    }
-    .....
+.....
+try {
+    /**
+     * @var NostoOrderInterface $order
+     * @var NostoAccount $account
+     * @var string $customerId
+     */
+    $service = new NostoServiceOrder($account);
+    $service->confirm($order, $customerId);
+} catch (NostoException $e) {
+    // handle error
+}
+.....
 ```
 
 ### Sending product re-crawl requests using the Nosto API
