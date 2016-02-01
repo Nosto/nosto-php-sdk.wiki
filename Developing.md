@@ -9,3 +9,28 @@ When developing or testing an extension using the SDK it may be useful to connec
 The sample `.env` file can viewed at https://github.com/Nosto/php-sdk/blob/master/.env.example
 
 Note that you can only have one .env file at a time, and if you wish to switch between environments you can copy them into `.env.[environment]` files. This way you can switch the environment by replacing the .env with the correct .env.[environment] file.
+
+### Coding Standards
+
+The extension follows a customised version the PSR-2 coding standards that come bundled with PHP Code Sniffer. A custom ruleset is bundles with the code. The following warnings are supressed:
+
+* Warnings about missing namespaces
+
+#### Install Codesniffer
+
+First `cd` into the root directory.
+
+Then install Codesniffer via composer:
+
+```bash
+curl -OL https://squizlabs.github.io/PHP_CodeSniffer/phpcs.phar
+php phpcs.phar install
+```
+
+#### Running Codesniffer
+
+You can run Code Sniffer using 
+
+```bash
+phpcs --standard=ruleset.xml --extensions=php --ignore=lib --ignore=_data --ignore=_support --ignore=tests .`
+```
