@@ -3,7 +3,7 @@ to Nosto to handle the updated product info. This is also true when adding new p
 This is done to update the recommendations including that product so that the newest information can be shown to the users
 on the site.
 
-Creating new products:
+###Creating new products:
 
 ```php
     .....
@@ -21,9 +21,9 @@ Creating new products:
     .....
 ```
 
-Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch create products.
+_Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch create products._
 
-Updating existing products:
+###Updating existing products:
 
 ```php
     .....
@@ -41,9 +41,9 @@ Updating existing products:
     .....
 ```
 
-Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch update products.
+_Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch update products._
 
-Deleting existing products:
+###Deleting existing products:
 
 ```php
     .....
@@ -61,4 +61,4 @@ Deleting existing products:
     .....
 ```
 
-Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch delete products.
+_Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch delete products._
