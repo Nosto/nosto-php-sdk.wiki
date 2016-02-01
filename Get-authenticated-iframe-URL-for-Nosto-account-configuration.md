@@ -3,23 +3,23 @@ backend.
 This iframe will load only content from nosto.com.
 
 ```php
-    .....
-    /**
-     * @var NostoAccount|null $account account with at least the 'SSO' token loaded or null if no account exists yet
-     * @var NostoAccountMetaIframeInterface $metaIframe
-     * @var NostoAccountMetaSingleSignOnInterface $metaSso
-     * @var array $params (optional) extra params to add to the iframe url
-     */
-    try
-    {
-        $url = Nosto::helper('iframe')->getUrl($metaSso, $metaIframe, $account, $params);
-    }
-    catch (NostoException $e)
-    {
-        // handle failure
-    }
-    // show the iframe to the user with given url
-    .....
+.....
+/**
+ * @var NostoAccount|null $account account with at least the 'SSO' token loaded or null if no account exists yet
+ * @var NostoAccountMetaIframeInterface $metaIframe
+ * @var NostoAccountMetaSingleSignOnInterface $metaSso
+ * @var array $params (optional) extra params to add to the iframe url
+ */
+try
+{
+    $url = Nosto::helper('iframe')->getUrl($metaSso, $metaIframe, $account, $params);
+}
+catch (NostoException $e)
+{
+    // handle failure
+}
+// show the iframe to the user with given url
+.....
 ```
 
 The iframe can communicate with your module through window.postMessage
@@ -27,16 +27,16 @@ The iframe can communicate with your module through window.postMessage
 file `src/js/NostoIframe.min.js` on the page where you show the iframe and just init the API.
 
 ```js
-    ...
-    Nosto.iframe({
-        iframeId: "nosto_iframe",
-        urls: {
-            createAccount: "url_to_the_create_account_endpoint_for_current_shop",
-            connectAccount: "url_to_the_connect_account_endpoint_for_current_shop",
-            deleteAccount: "url_to_the_delete_account_endpoint_for_current_shop"
-        },
-        xhrParams: {} // additional xhr params to include in the requests
-    });
+...
+Nosto.iframe({
+    iframeId: "nosto_iframe",
+    urls: {
+        createAccount: "url_to_the_create_account_endpoint_for_current_shop",
+        connectAccount: "url_to_the_connect_account_endpoint_for_current_shop",
+        deleteAccount: "url_to_the_delete_account_endpoint_for_current_shop"
+    },
+    xhrParams: {} // additional xhr params to include in the requests
+});
 ```
 
 The iframe API makes POST requests to the specified endpoints with content-type `application/x-www-form-urlencoded`.
