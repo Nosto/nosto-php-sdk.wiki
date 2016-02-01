@@ -9,8 +9,8 @@ First `cd` into the root directory.
 Then install Codesniffer via composer:
 
 ```bash
-    curl -OL https://squizlabs.github.io/PHP_CodeSniffer/phpcs.phar
-    php phpcs.phar install
+curl -OL https://squizlabs.github.io/PHP_CodeSniffer/phpcs.phar
+php phpcs.phar install
 ```
 
 ### Running Codesniffer
@@ -18,5 +18,5 @@ Then install Codesniffer via composer:
 You can run Code Sniffer using 
 
 ```
-    phpcs --standard=ruleset.xml --extensions=php --ignore=lib --ignore=_data --ignore=_support --ignore=tests .`
+phpcs --standard=ruleset.xml --extensions=php --ignore=lib --ignore=_data --ignore=_support --ignore=tests .`
 ```
