@@ -13,4 +13,8 @@ Then install Codesniffer via composer:
     php phpcs.phar install
 ```
 
-You can run Code Sniffer using `phpcs --standard=ruleset.xml --extensions=php --ignore=lib --ignore=_data --ignore=_support --ignore=tests .`
+### Running Codesniffer
+
+You can run Code Sniffer using 
+
+`phpcs --standard=ruleset.xml --extensions=php --ignore=lib --ignore=_data --ignore=_support --ignore=tests .`
