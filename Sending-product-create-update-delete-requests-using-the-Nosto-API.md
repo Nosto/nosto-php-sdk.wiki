@@ -6,19 +6,19 @@ on the site.
 ###Creating new products:
 
 ```php
-    .....
-    try {
-        /**
-         * @var NostoProductInterface $product
-         * @var NostoAccount $account
-         */
-        $service = new NostoServiceProduct($account);
-        $service->addProduct($product);
-        $service->create();
-    } catch (NostoException $e) {
-        // handle error
-    }
-    .....
+.....
+try {
+    /**
+     * @var NostoProductInterface $product
+     * @var NostoAccount $account
+     */
+    $service = new NostoServiceProduct($account);
+    $service->addProduct($product);
+    $service->create();
+} catch (NostoException $e) {
+    // handle error
+}
+.....
 ```
 
 _Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch create products._
@@ -26,19 +26,19 @@ _Note: you can call `addProduct` multiple times to add more products to the requ
 ###Updating existing products:
 
 ```php
-    .....
-    try {
-        /**
-         * @var NostoProductInterface $product
-         * @var NostoAccount $account
-         */
-        $service = new NostoServiceProduct($account);
-        $service->addProduct($product);
-        $service->update();
-    } catch (NostoException $e) {
-        // handle error
-    }
-    .....
+.....
+try {
+    /**
+     * @var NostoProductInterface $product
+     * @var NostoAccount $account
+     */
+    $service = new NostoServiceProduct($account);
+    $service->addProduct($product);
+    $service->update();
+} catch (NostoException $e) {
+    // handle error
+}
+.....
 ```
 
 _Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch update products._
@@ -46,19 +46,19 @@ _Note: you can call `addProduct` multiple times to add more products to the requ
 ###Deleting existing products:
 
 ```php
-    .....
-    try {
-        /**
-         * @var NostoProductInterface $product
-         * @var NostoAccount $account
-         */
-        $service = new NostoServiceProduct($account);
-        $service->addProduct($product);
-        $service->delete();
-    } catch (NostoException $e) {
-        // handle error
-    }
-    .....
+.....
+try {
+    /**
+     * @var NostoProductInterface $product
+     * @var NostoAccount $account
+     */
+    $service = new NostoServiceProduct($account);
+    $service->addProduct($product);
+    $service->delete();
+} catch (NostoException $e) {
+    // handle error
+}
+.....
 ```
 
 _Note: you can call `addProduct` multiple times to add more products to the request. This way you can batch delete products._
