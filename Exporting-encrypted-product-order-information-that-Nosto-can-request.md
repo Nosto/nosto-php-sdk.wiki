@@ -12,35 +12,35 @@ for fetching batches of data. These must be implemented as GET parameters "limit
 integer values and expected to be applied to the data set being exported.
 
 ```php
-    .....
-    /**
-     * @var NostoProductInterface[] $products
-     * @var NostoAccount $account
-     */
-    $collection = new NostoExportCollectionProduct();
-    foreach ($products as $product) {
-        $collection[] = $product;
-    }
-    // The exported will encrypt the collection and output the result.
-    $cipher_text = NostoExporter::export($account, $collection);
-    echo $cipher_text;
-    // It is important to stop the script execution after the export, in order to avoid any additional data being outputted.
-    die();
+.....
+/**
+ * @var NostoProductInterface[] $products
+ * @var NostoAccount $account
+ */
+$collection = new NostoExportCollectionProduct();
+foreach ($products as $product) {
+    $collection[] = $product;
+}
+// The exported will encrypt the collection and output the result.
+$cipher_text = NostoExporter::export($account, $collection);
+echo $cipher_text;
+// It is important to stop the script execution after the export, in order to avoid any additional data being outputted.
+die();
 ```
 
 ```php
-    .....
-    /**
-     * @var NostoOrderInterface[] $orders
-     * @var NostoAccount $account
-     */
-    $collection = new NostoExportCollectionOrder();
-    foreach ($orders as $order) {
-        $collection[] = $order;
-    }
-    // The exported will encrypt the collection and output the result.
-    $cipher_text = NostoExporter::export($account, $collection);
-    echo $cipher_text;
-    // It is important to stop the script execution after the export, in order to avoid any additional data being outputted.
-    die();
+.....
+/**
+ * @var NostoOrderInterface[] $orders
+ * @var NostoAccount $account
+ */
+$collection = new NostoExportCollectionOrder();
+foreach ($orders as $order) {
+    $collection[] = $order;
+}
+// The exported will encrypt the collection and output the result.
+$cipher_text = NostoExporter::export($account, $collection);
+echo $cipher_text;
+// It is important to stop the script execution after the export, in order to avoid any additional data being outputted.
+die();
 ```
