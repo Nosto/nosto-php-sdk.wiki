@@ -68,6 +68,11 @@ Then start the api-mock server with the API blueprint:
 api-mock tests/api-blueprint.md
 ```
 
+When running the tests for the first time you must generate the helper classes by running:
+
+```bash
+vendor/bin/codecept build
+```
 Then in another window run the tests:
 
 ```bash
