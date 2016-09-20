@@ -21,3 +21,40 @@ try {
 }
 .....
 ```
+
+### Other programming languages and non SDK implementations
+
+In case you are unable to use our PHP SDK you can still use the order confirmation API. Order confirmations must be sent using POST method to URL https://api.nosto.com/visits/order/confirm/$m/$v where `$m` is the merchant id and `$v` is the cookie id set by Nosto. Please note that you need to store the cookie id in your backend and provide that during the order confirmation and API call.  
+
+Example of JSON payload looks like this:
+```json
+{
+  "order_number":"1001",
+  "buyer":{
+    "first_name":"Test",
+    "last_name":"User",
+    "email":"testuser@nosto.com"
+  },
+  "created_at":"2016-09-19 12:13:32",
+  "payment_provider":"cashondelivery",
+  "purchased_items":[
+    {
+      "product_id":"123",
+      "quantity":1,
+      "name":"Aviator Sunglasses",
+      "unit_price":"99.00",
+      "price_currency_code":"EUR"
+    },
+    {
+      "product_id":"321",
+      "quantity":1,
+      "name":"Alpaca Throw",
+      "unit_price":"199.90",
+      "price_currency_code":"EUR"
+    }
+  ],
+  "order_status_code":"pending",
+  "order_status_label":"Pending"
+}
+```
+ 
