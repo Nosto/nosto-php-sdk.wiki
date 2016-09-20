@@ -15,8 +15,7 @@ try {
      * @var NostoAccount $account
      * @var string $customerId
      */
-    $service = new NostoServiceOrder($account);
-    $service->confirm($order, $customerId);
+    NostoOrderConfirmation::send($order, $account, $customerId);
 } catch (NostoException $e) {
     // handle error
 }
