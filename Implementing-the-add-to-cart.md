@@ -104,6 +104,8 @@ If you do create a custom controller, here are some proven guidelines. Your cust
 * The CSRF (security) token
 * The quantity
 
+Looking at custom add-to-cart controller for [Magento](https://github.com/Nosto/nosto-magento/blob/develop/app/code/community/Nosto/Tagging/controllers/AddToCartController.php) should be a good reference point.
+
 #### CSRF Protection
 
 If you are reusing an existing controller, the endpoint may have some sort of CSRF protection. The CSRF token generally exists on the page and you should be able to extract it via Javascript before doing the POST. Alternatively, you could render the Javascript snippet onto the page with the CSRF token rendered into the script.
