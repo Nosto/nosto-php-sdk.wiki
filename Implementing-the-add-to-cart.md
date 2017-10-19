@@ -96,9 +96,9 @@ Here's an example of the built-in JTL add-to-cart controller that requires not o
 
 #### Custom Controllers
 
-If your controller requires additional parameters such the attribute (size and colour) of the product being added, you may need to build a custom controller as these attributes aren't easily accessible in the recommendation slot.
+If your controller requires additional parameters such the attribute (size and color) of the product being added, you may need to build a custom controller as these attributes aren't easily accessible in the recommendation slot. The examples that shown above highlight some of the complexities involved in reusing the built-in add to cart controller. 
 
-Your custom controller should require only the following fields:
+If you do create a custom controller, here are some proven guidelines. Your custom controller should require only the following fields:
 
 * Product Id. / Variation Id. (or both)
 * The CSRF (security) token
@@ -106,9 +106,4 @@ Your custom controller should require only the following fields:
 
 #### CSRF Protection
 
-If you are reusing an existing controller, the endpoint may have some sort of CSRF protection. The CSRF token generally exists on the page and you should be able to extract it via Javascript before doing the POST. Alternatively you could render the Javascript snippet onto the page with the CSRF token rendered into the script.
-
-
-
-
-
+If you are reusing an existing controller, the endpoint may have some sort of CSRF protection. The CSRF token generally exists on the page and you should be able to extract it via Javascript before doing the POST. Alternatively, you could render the Javascript snippet onto the page with the CSRF token rendered into the script.
