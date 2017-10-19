@@ -85,7 +85,12 @@ Most platforms ship with an add-to-cart controller that can be reused. (It is ir
 
 The Javascript function posts the product-id to the controller to add the product to the cart. Here are some examples of the built-in add to cart controller in some platforms
 
+Here's an example of the built-in Magento add-to-cart controller that requires not only identifier but also the attributes of the product being added. The URL has an embedded token and the form post parameters have a CSRF token. This makes the controller hard to reuse.
+
 <img width="631" alt="screen shot 2017-10-19 at 15 22 41" src="https://user-images.githubusercontent.com/327432/31770602-674495f8-b4e1-11e7-8372-392be2cccec0.png">
+
+Here's an example of the built-in JTL add-to-cart controller that requires not only identifier but also the attributes of the product being added. The URL is the URL of the product being added and the form post parameters have a CSRF token. This makes the controller hard to reuse.
+
 <img width="631" alt="screen shot 2017-10-19 at 15 20 55" src="https://user-images.githubusercontent.com/327432/31770562-2ca536dc-b4e1-11e7-9a9a-a3b2a9386ccd.png">
 
 
