@@ -83,7 +83,11 @@ The Javascript function must be exposed on the parent window so it that it can b
 
 Most platforms ship with an add-to-cart controller that can be reused. (It is irrelevant whether the controller is an Ajax endpoint or not. How you update your mini-cart is highly platform specific.)
 
-The Javascript function posts the product-id to the controller to add the product to the cart.
+The Javascript function posts the product-id to the controller to add the product to the cart. Here are some examples of the built-in add to cart controller in some platforms
+
+<img width="632" alt="screen shot 2017-10-19 at 15 20 24" src="https://user-images.githubusercontent.com/327432/31770561-2c8d06f2-b4e1-11e7-862c-654c28d99b84.png">
+<img width="631" alt="screen shot 2017-10-19 at 15 20 55" src="https://user-images.githubusercontent.com/327432/31770562-2ca536dc-b4e1-11e7-9a9a-a3b2a9386ccd.png">
+
 
 #### Custom Controllers
 
