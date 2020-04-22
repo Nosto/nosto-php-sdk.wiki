@@ -1,1 +1,1 @@
-Welcome to the php-sdk wiki!
+This wiki content has been moved to https://docs.nosto.com/php-sdk

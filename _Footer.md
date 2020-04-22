@@ -1,1 +1,1 @@
-[![Apply Now](https://user-images.githubusercontent.com/327432/63690366-1d1fc300-c815-11e9-8b87-2e33a863fda9.png)](https://www.nosto.com/join-us/)
+This wiki content has been moved to https://docs.nosto.com/php-sdk
